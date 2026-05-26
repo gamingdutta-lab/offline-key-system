@@ -34,7 +34,7 @@ bool checkKey(const std::string& key) {
         std::cout << "Key Valid\n";
 
         std::cout << "Expiry: "
-                  << generateExpiryDate(5)
+                  << "2026-05-31 23:59:59"
                   << std::endl;
 
         return true;
